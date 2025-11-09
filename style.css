@@ -1,0 +1,21 @@
+/*
+Theme Name: Port City Pixel Base
+Theme URI: https://portcitypixel.com
+Author: Port City Pixel
+Author URI: https://portcitypixel.com
+Description: A modern block theme foundation for Port City Pixel client projects. Built to work with Tailwind CSS and Draft Layout converter.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: portcitypixel
+Tags: block-theme, full-site-editing, tailwind, custom-colors, custom-menu, editor-style, featured-images, flexible-header, full-width-template, rtl-language-support, theme-options, threaded-comments, translation-ready, wide-blocks
+*/
+
+/*
+ * This is a minimal block theme designed to work with Draft Layout's converter tool.
+ * All styling should come from Tailwind patterns created with Draft Layout.
+ * This file intentionally contains minimal styling to serve as a blank canvas.
+ */
